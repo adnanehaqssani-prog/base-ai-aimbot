@@ -1,0 +1,10 @@
+torch
+torchvision
+ultralytics
+opencv-python
+mss
+numpy
+pywin32
+keyboard
+PyQt6
+pyserial

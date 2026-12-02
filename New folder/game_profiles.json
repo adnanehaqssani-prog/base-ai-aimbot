@@ -1,0 +1,17 @@
+{
+  "Fortnite": {
+    "model_path": "yolov12n_fortnite.pt",
+    "fov_size": 640,
+    "confidence_threshold": 0.45
+  },
+  "Blood Strike": {
+    "model_path": "yolov12n_bloodstrike.pt",
+    "fov_size": 640,
+    "confidence_threshold": 0.50
+  },
+  "Universal": {
+    "model_path": "yolov12.pt",
+    "fov_size": 640,
+    "confidence_threshold": 0.45
+  }
+}
